@@ -45,7 +45,7 @@
        <?php foreach($_SESSION['todos'] AS $todo): ?>
         <li class="todo-item">
           <!-- <input type="checkbox"> -->
-          <span><?php echo $todo?></span>
+          <span><?php echo htmlspecialchars($todo)?></span>
           <button class="delete-btn">X</button>
         </li>
 
